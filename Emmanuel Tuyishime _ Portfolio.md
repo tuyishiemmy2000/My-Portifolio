@@ -2,7 +2,7 @@
 
 # Emmanuel Tuyishime
 
-Registered nurse and MSc Data Science candidate, building machine learning for health and agriculture in Rwanda.
+Registered nurse and MSc Data Science candidate.
 
 ## About
 
